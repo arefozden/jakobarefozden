@@ -1,88 +1,106 @@
-<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Python · Beginner · Jakob Aref Øzden</title><link rel="icon" href="../../../favicon.png"><link rel="stylesheet" href="../../../learning/learning.css"><script defer src="../../../assets/js/site.js"></script></head><body><header class="site-header"><div class="container nav"><a class="brand" href="../../../">Jakob Aref <i>Øzden.</i></a><nav class="nav-links"><a href="../../../">Home</a><a href="../../../about/">About</a><a href="../../../projects/">Projects</a><a href="../../../skills/">Skills</a><a href="../../../learning/">Learning</a><a href="../../../blog/">Blog</a><a href="../../../contact/">Contact</a><a href="../../../cv/">CV</a></nav><button class="theme-btn" data-theme-toggle>◐ Theme</button></div></header><main class="container page"><section class="learn-hero"><span class="learn-label">KUT / Python-1</span><h1>Python · Beginner</h1><p>Input, arithmetic, conditions and error handling</p></section><a class="link" href="../">← All modules</a> · <a class="link" href="../../playground/">Code playground</a><p>Original Norwegian classroom examples from the KUT repository.</p><input class="learn-search" data-filter placeholder="Find an example" aria-label="Find an example"><div class="lesson-list"><div class="lesson-row" data-item><span>eksempel-biletkalk1.py</span><a href="../../examples/Python-1/eksempel-biletkalk1.py">Open original →</a></div><details><summary>View Python source</summary><pre># Enkel billettkalkulator
+<!DOCTYPE html>
+<html data-theme="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Python · Beginner · Jakob Aref Øzden</title><link href="../../../favicon.png" rel="icon"/><link href="../../../learning/learning.css" rel="stylesheet"/><script defer="" src="../../../assets/js/site.js"></script><link href="../kut-course.css" rel="stylesheet"/><script defer="" src="../kut-course.js"></script></head><body><header class="site-header"><div class="container nav"><a class="brand" href="../../../">Jakob Aref <i>Øzden.</i></a><nav class="nav-links"><a href="../../../">Home</a><a href="../../../about/">About</a><a href="../../../projects/">Projects</a><a href="../../../skills/">Skills</a><a href="../../../learning/">Learning</a><a href="../../../blog/">Blog</a><a href="../../../contact/">Contact</a><a href="../../../cv/">CV</a></nav><button class="theme-btn" data-theme-toggle="">◐ Theme</button></div></header><main class="container page"><section class="learn-hero"><span class="learn-label">KUT / Python-1</span><h1>Python · Beginner</h1><p>Input, arithmetic, conditions and error handling</p></section><a class="link" href="../">← All modules</a> · <a class="link" href="../../playground/">Code playground</a><section class="kut-progress"><strong data-count=""></strong><progress max="10" value="0"></progress></section><details open=""><summary>Lesson contents</summary><ol><li><a href="#Python-1-1">First program</a></li><li><a href="#Python-1-2">Variables and types</a></li><li><a href="#Python-1-3">Input</a></li><li><a href="#Python-1-4">Arithmetic</a></li><li><a href="#Python-1-5">Conditions</a></li><li><a href="#Python-1-6">For loops</a></li><li><a href="#Python-1-7">While loops</a></li><li><a href="#Python-1-8">Lists</a></li><li><a href="#Python-1-9">Functions</a></li><li><a href="#Python-1-10">Error handling</a></li></ol></details><article class="kut-lesson" id="Python-1-1"><span class="learn-label">Lesson 01</span><h2>First program</h2><p>Python executes statements in order. Indentation defines blocks.</p><pre><code>print("Hello, world!")</code></pre><div class="kut-task"><strong>Try it yourself</strong><p>Print your favorite subject.</p></div><details><summary>Check your answer</summary><p>Use print with a quoted string.</p></details><label class="kut-done"><input data-done="kut-Python-1-1" type="checkbox"/> Mark lesson complete</label></article><article class="kut-lesson" id="Python-1-2"><span class="learn-label">Lesson 02</span><h2>Variables and types</h2><p>Variables refer to values. int, float, str and bool are common types.</p><pre><code>age=16
+print(type(age))</code></pre><div class="kut-task"><strong>Try it yourself</strong><p>Create a float variable.</p></div><details><summary>Check your answer</summary><p>For example price=12.5.</p></details><label class="kut-done"><input data-done="kut-Python-1-2" type="checkbox"/> Mark lesson complete</label></article><article class="kut-lesson" id="Python-1-3"><span class="learn-label">Lesson 03</span><h2>Input</h2><p>input returns a string. Convert numeric input explicitly.</p><pre><code>age=int(input("Age: "))
+print(age+1)</code></pre><div class="kut-task"><strong>Try it yourself</strong><p>Ask for two numbers and add them.</p></div><details><summary>Check your answer</summary><p>Convert both with int or float.</p></details><label class="kut-done"><input data-done="kut-Python-1-3" type="checkbox"/> Mark lesson complete</label></article><article class="kut-lesson" id="Python-1-4"><span class="learn-label">Lesson 04</span><h2>Arithmetic</h2><p>Use arithmetic operators including // for floor division and % for remainder.</p><pre><code>print(17//5,17%5)</code></pre><div class="kut-task"><strong>Try it yourself</strong><p>Find quotient and remainder of 23 divided by 4.</p></div><details><summary>Check your answer</summary><p>5 and 3.</p></details><label class="kut-done"><input data-done="kut-Python-1-4" type="checkbox"/> Mark lesson complete</label></article><article class="kut-lesson" id="Python-1-5"><span class="learn-label">Lesson 05</span><h2>Conditions</h2><p>if, elif and else select branches using conditions and indentation.</p><pre><code>score=70
+if score&gt;=50:
+    print("Pass")
+else:
+    print("Retry")</code></pre><div class="kut-task"><strong>Try it yourself</strong><p>Test score 49.</p></div><details><summary>Check your answer</summary><p>Retry.</p></details><label class="kut-done"><input data-done="kut-Python-1-5" type="checkbox"/> Mark lesson complete</label></article><article class="kut-lesson" id="Python-1-6"><span class="learn-label">Lesson 06</span><h2>For loops</h2><p>range generates integers up to but excluding its stop value.</p><pre><code>for i in range(1,6):
+    print(i)</code></pre><div class="kut-task"><strong>Try it yourself</strong><p>Print 2,4,6,8,10.</p></div><details><summary>Check your answer</summary><p>range(2,11,2).</p></details><label class="kut-done"><input data-done="kut-Python-1-6" type="checkbox"/> Mark lesson complete</label></article><article class="kut-lesson" id="Python-1-7"><span class="learn-label">Lesson 07</span><h2>While loops</h2><p>A while loop repeats while its condition is true. Update the condition to avoid accidental infinite loops.</p><pre><code>n=3
+while n&gt;0:
+    print(n)
+    n-=1</code></pre><div class="kut-task"><strong>Try it yourself</strong><p>Count down from 5.</p></div><details><summary>Check your answer</summary><p>Set n=5.</p></details><label class="kut-done"><input data-done="kut-Python-1-7" type="checkbox"/> Mark lesson complete</label></article><article class="kut-lesson" id="Python-1-8"><span class="learn-label">Lesson 08</span><h2>Lists</h2><p>Lists are mutable ordered collections with zero-based indexes.</p><pre><code>items=["pen","book"]
+items.append("bag")
+print(items[-1])</code></pre><div class="kut-task"><strong>Try it yourself</strong><p>Print every item using a loop.</p></div><details><summary>Check your answer</summary><p>for item in items: print(item).</p></details><label class="kut-done"><input data-done="kut-Python-1-8" type="checkbox"/> Mark lesson complete</label></article><article class="kut-lesson" id="Python-1-9"><span class="learn-label">Lesson 09</span><h2>Functions</h2><p>def defines a function; return sends a result to the caller.</p><pre><code>def area(w,h):
+    return w*h
+print(area(3,4))</code></pre><div class="kut-task"><strong>Try it yourself</strong><p>Write a function for perimeter.</p></div><details><summary>Check your answer</summary><p>return 2*(w+h).</p></details><label class="kut-done"><input data-done="kut-Python-1-9" type="checkbox"/> Mark lesson complete</label></article><article class="kut-lesson" id="Python-1-10"><span class="learn-label">Lesson 10</span><h2>Error handling</h2><p>Catch expected exceptions rather than hiding all errors.</p><pre><code>try:
+    n=int(input("Number: "))
+except ValueError:
+    print("Invalid number")</code></pre><div class="kut-task"><strong>Try it yourself</strong><p>Enter letters instead of a number.</p></div><details><summary>Check your answer</summary><p>The ValueError handler runs.</p></details><label class="kut-done"><input data-done="kut-Python-1-10" type="checkbox"/> Mark lesson complete</label></article><nav class="kut-nav"><a href="../JavaScript-del2/">← Previous module</a><a href="../GH/">Next module →</a></nav><h2>Original Norwegian classroom examples</h2><p>Original Norwegian classroom examples from the KUT repository.</p><input aria-label="Find an example" class="learn-search" data-filter="" placeholder="Find an example"/><div class="lesson-list"><div class="lesson-row" data-item=""><span>eksempel-biletkalk1.py</span><a href="../../examples/Python-1/eksempel-biletkalk1.py">Open original →</a></div><details><summary>View Python source</summary><pre># Enkel billettkalkulator
 
-antall = int(input(&quot;Hvor mange billetter vil du kjøpe? &quot;))
-pris = float(input(&quot;Hva koster én billett? &quot;))
+antall = int(input("Hvor mange billetter vil du kjøpe? "))
+pris = float(input("Hva koster én billett? "))
 
 total = antall * pris
 
-print(&quot;Totalpris:&quot;, total, &quot;kr&quot;)</pre></details><div class="lesson-row" data-item><span>eksempel-biletkalk2.py</span><a href="../../examples/Python-1/eksempel-biletkalk2.py">Open original →</a></div><details><summary>View Python source</summary><pre># Billettkalkulator med rabatt
+print("Totalpris:", total, "kr")</pre></details><div class="lesson-row" data-item=""><span>eksempel-biletkalk2.py</span><a href="../../examples/Python-1/eksempel-biletkalk2.py">Open original →</a></div><details><summary>View Python source</summary><pre># Billettkalkulator med rabatt
 
-antall = int(input(&quot;Hvor mange billetter vil du kjøpe? &quot;))
-pris = float(input(&quot;Hva koster én billett? &quot;))
+antall = int(input("Hvor mange billetter vil du kjøpe? "))
+pris = float(input("Hva koster én billett? "))
 
 total = antall * pris
 
 if antall &gt;= 5:
     rabatt = total * 0.20
     total = total - rabatt
-    print(&quot;Du får 20 % rabatt!&quot;)
+    print("Du får 20 % rabatt!")
 else:
-    print(&quot;Ingen rabatt.&quot;)
+    print("Ingen rabatt.")
 
-print(&quot;Totalpris:&quot;, total, &quot;kr&quot;)</pre></details><div class="lesson-row" data-item><span>if.py</span><a href="../../examples/Python-1/if.py">Open original →</a></div><details><summary>View Python source</summary><pre>alder = int(input(&quot;Alder: &quot;))
+print("Totalpris:", total, "kr")</pre></details><div class="lesson-row" data-item=""><span>if.py</span><a href="../../examples/Python-1/if.py">Open original →</a></div><details><summary>View Python source</summary><pre>alder = int(input("Alder: "))
 if alder &gt;= 16:
-    print(&quot;16 år eller eldre&quot;)
+    print("16 år eller eldre")
 else:
-    print(&quot;Under 16 år&quot;)
-</pre></details><div class="lesson-row" data-item><span>input.py</span><a href="../../examples/Python-1/input.py">Open original →</a></div><details><summary>View Python source</summary><pre>navn = input(&quot;Hva heter du? &quot;)
-print(&quot;Hei&quot;, navn)
+    print("Under 16 år")
+</pre></details><div class="lesson-row" data-item=""><span>input.py</span><a href="../../examples/Python-1/input.py">Open original →</a></div><details><summary>View Python source</summary><pre>navn = input("Hva heter du? ")
+print("Hei", navn)
 # input() gir tekst (str)
-</pre></details><div class="lesson-row" data-item><span>mitt-forste.py</span><a href="../../examples/Python-1/mitt-forste.py">Open original →</a></div><details><summary>View Python source</summary><pre>print(&quot;Hei, verden!&quot;)
-print(&quot;Velkommen til Python&quot;)</pre></details><div class="lesson-row" data-item><span>regning.py</span><a href="../../examples/Python-1/regning.py">Open original →</a></div><details><summary>View Python source</summary><pre>antall = int(input(&quot;Antall: &quot;))
+</pre></details><div class="lesson-row" data-item=""><span>mitt-forste.py</span><a href="../../examples/Python-1/mitt-forste.py">Open original →</a></div><details><summary>View Python source</summary><pre>print("Hei, verden!")
+print("Velkommen til Python")</pre></details><div class="lesson-row" data-item=""><span>regning.py</span><a href="../../examples/Python-1/regning.py">Open original →</a></div><details><summary>View Python source</summary><pre>antall = int(input("Antall: "))
 pris = 25
-print(&quot;Sum:&quot;, antall * pris)
-</pre></details><div class="lesson-row" data-item><span>try/try1.py</span><a href="../../examples/Python-1/try/try1.py">Open original →</a></div><details><summary>View Python source</summary><pre>alder = input(&quot;Hvor gammel er du? &quot;)
+print("Sum:", antall * pris)
+</pre></details><div class="lesson-row" data-item=""><span>try/try1.py</span><a href="../../examples/Python-1/try/try1.py">Open original →</a></div><details><summary>View Python source</summary><pre>alder = input("Hvor gammel er du? ")
 
-print(alder + &quot; år&quot;)
-print(type(alder))</pre></details><div class="lesson-row" data-item><span>try/try2.py</span><a href="../../examples/Python-1/try/try2.py">Open original →</a></div><details><summary>View Python source</summary><pre>alder = int(input(&quot;Hvor gammel er du? &quot;))
-hoyde = float(input(&quot;Hvor høy er du i meter? &quot;))
+print(alder + " år")
+print(type(alder))</pre></details><div class="lesson-row" data-item=""><span>try/try2.py</span><a href="../../examples/Python-1/try/try2.py">Open original →</a></div><details><summary>View Python source</summary><pre>alder = int(input("Hvor gammel er du? "))
+hoyde = float(input("Hvor høy er du i meter? "))
 
-print(&quot;Neste år er du&quot;, alder + 1, &quot;år.&quot;)
-print(&quot;Høyden din er&quot;, hoyde, &quot;meter.&quot;)</pre></details><div class="lesson-row" data-item><span>try/try3.py</span><a href="../../examples/Python-1/try/try3.py">Open original →</a></div><details><summary>View Python source</summary><pre>try:
-    alder = int(input(&quot;Hvor gammel er du? &quot;))
-    print(&quot;Neste år er du&quot;, alder + 1, &quot;år.&quot;)
+print("Neste år er du", alder + 1, "år.")
+print("Høyden din er", hoyde, "meter.")</pre></details><div class="lesson-row" data-item=""><span>try/try3.py</span><a href="../../examples/Python-1/try/try3.py">Open original →</a></div><details><summary>View Python source</summary><pre>try:
+    alder = int(input("Hvor gammel er du? "))
+    print("Neste år er du", alder + 1, "år.")
 
 except ValueError:
-    print(&quot;Feil! Du må skrive inn et tall.&quot;)</pre></details><div class="lesson-row" data-item><span>try/try4.py</span><a href="../../examples/Python-1/try/try4.py">Open original →</a></div><details><summary>View Python source</summary><pre>try:
-    antall = int(input(&quot;Antall billetter: &quot;))
-    print(&quot;Total:&quot;, antall * 50)
+    print("Feil! Du må skrive inn et tall.")</pre></details><div class="lesson-row" data-item=""><span>try/try4.py</span><a href="../../examples/Python-1/try/try4.py">Open original →</a></div><details><summary>View Python source</summary><pre>try:
+    antall = int(input("Antall billetter: "))
+    print("Total:", antall * 50)
 except ValueError:
-    print(&quot;Skriv et helt tall!&quot;)
-</pre></details><div class="lesson-row" data-item><span>try/try5.py</span><a href="../../examples/Python-1/try/try5.py">Open original →</a></div><details><summary>View Python source</summary><pre># Billettkalkulator med feilhåndtering
+    print("Skriv et helt tall!")
+</pre></details><div class="lesson-row" data-item=""><span>try/try5.py</span><a href="../../examples/Python-1/try/try5.py">Open original →</a></div><details><summary>View Python source</summary><pre># Billettkalkulator med feilhåndtering
 
 try:
-    antall = int(input(&quot;Hvor mange billetter? &quot;))
-    pris = float(input(&quot;Pris per billett? &quot;))
+    antall = int(input("Hvor mange billetter? "))
+    pris = float(input("Pris per billett? "))
 
     total = antall * pris
 
     if antall &gt;= 5:
         total = total * 0.80
-        print(&quot;Du får 20 % rabatt!&quot;)
+        print("Du får 20 % rabatt!")
 
-    print(&quot;Totalpris:&quot;, total, &quot;kr&quot;)
+    print("Totalpris:", total, "kr")
 
 except ValueError:
-    print(&quot;Feil! Du må skrive inn gyldige tall.&quot;)</pre></details><div class="lesson-row" data-item><span>try/try6.py</span><a href="../../examples/Python-1/try/try6.py">Open original →</a></div><details><summary>View Python source</summary><pre># Billettkalkulator med feilhåndtering
+    print("Feil! Du må skrive inn gyldige tall.")</pre></details><div class="lesson-row" data-item=""><span>try/try6.py</span><a href="../../examples/Python-1/try/try6.py">Open original →</a></div><details><summary>View Python source</summary><pre># Billettkalkulator med feilhåndtering
 
 try:
-    antall = int(input(&quot;Hvor mange billetter? &quot;))
-    pris = float(input(&quot;Pris per billett? &quot;))
+    antall = int(input("Hvor mange billetter? "))
+    pris = float(input("Pris per billett? "))
 
     if antall &lt;= 0 or pris &lt;= 0:
-        print(&quot;Feil! Antall og pris må være større enn 0.&quot;)
+        print("Feil! Antall og pris må være større enn 0.")
 
     else:
         total = antall * pris
 
         if antall &gt;= 5:
             total = total * 0.80
-            print(&quot;Du får 20 % rabatt!&quot;)
+            print("Du får 20 % rabatt!")
 
-        print(&quot;Totalpris:&quot;, total, &quot;kr&quot;)
+        print("Totalpris:", total, "kr")
 
 except ValueError:
-    print(&quot;Feil! Du må skrive inn gyldige tall.&quot;)</pre></details><div class="lesson-row" data-item><span>variabler.py</span><a href="../../examples/Python-1/variabler.py">Open original →</a></div><details><summary>View Python source</summary><pre>navn = &quot;Sara&quot;
+    print("Feil! Du må skrive inn gyldige tall.")</pre></details><div class="lesson-row" data-item=""><span>variabler.py</span><a href="../../examples/Python-1/variabler.py">Open original →</a></div><details><summary>View Python source</summary><pre>navn = "Sara"
 alder = 16
 pris = 49.5
 print(navn, alder, pris)
